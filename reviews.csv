@@ -1,0 +1,41 @@
+review_id,product_id,customer_id,rating,comment
+1,16,12,4,Excellent
+2,11,22,1,Not bad
+3,11,14,4,Excellent
+4,13,27,5,Good
+5,15,3,3,Excellent
+6,11,4,4,Poor quality
+7,1,22,5,Would buy again
+8,14,2,2,Poor quality
+9,12,20,4,Value for money
+10,15,25,1,Not bad
+11,9,18,2,Excellent
+12,15,29,4,Good
+13,1,21,5,Not bad
+14,6,10,5,Good
+15,18,14,1,Not bad
+16,4,15,1,Value for money
+17,5,16,3,Poor quality
+18,9,14,4,Would buy again
+19,8,15,5,Not bad
+20,13,7,5,Poor quality
+21,5,28,1,Excellent
+22,14,11,5,Excellent
+23,1,10,3,Poor quality
+24,19,22,4,Not bad
+25,15,18,4,Excellent
+26,11,18,5,Would buy again
+27,15,30,3,Not bad
+28,8,19,4,Not bad
+29,14,2,3,Value for money
+30,16,23,4,Would buy again
+31,5,16,1,Not bad
+32,17,19,3,Good
+33,15,4,5,Would buy again
+34,1,24,2,Would buy again
+35,5,3,4,Excellent
+36,11,20,4,Value for money
+37,3,28,3,Value for money
+38,18,13,3,Value for money
+39,16,28,5,Good
+40,20,3,2,Value for money
